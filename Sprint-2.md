@@ -91,30 +91,30 @@ https://github.com/ISIS3510-202401-Team31/Android-Kotlin/releases/tag/V0.1
 
 ## Flutter Project
 
-https://github.com/orgs/ISIS3510-202401-Team31/projects/2
+https://github.com/orgs/ISIS3510-202401-Team37/projects/2
 
-https://github.com/ISIS3510-202401-Team31/Flutter/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202401-Team37/Flutter/pulls?q=is%3Apr+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team31/Flutter/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202401-Team37/Flutter/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team31/Flutter/milestones
+https://github.com/ISIS3510-202401-Team37/Flutter/milestones
 
 ## Backend Project
 
-https://github.com/orgs/ISIS3510-202401-Team31/projects/4
+https://github.com/orgs/ISIS3510-202401-Team37/projects/4
 
-https://github.com/ISIS3510-202401-Team31/Backend/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202401-Team37/Backend/pulls?q=is%3Apr+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team31/Backend/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202401-Team37/Backend/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team31/Backend/milestones
+https://github.com/ISIS3510-202401-Team37/Backend/milestones
 
 ## Analytics Project
 
-https://github.com/orgs/ISIS3510-202401-Team31/projects/5
+https://github.com/orgs/ISIS3510-202401-Team37/projects/5
 
-https://github.com/ISIS3510-202401-Team31/Analytics/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202401-Team37/Analytics/pulls?q=is%3Apr+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team31/Analytics/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202401-Team37/Analytics/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team31/Analytics/milestones
+https://github.com/ISIS3510-202401-Team37/Analytics/milestones
