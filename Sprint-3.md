@@ -11,6 +11,13 @@ What are the key features or functionalities that users are requesting the most,
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/9f0bf968-4528-4bf8-b521-afc643f43172)
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/53be83c3-f000-4e11-b37e-d72555a30d09)
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/7b7d7e08-d2b8-48a8-8fe8-5d91a062b020)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/41bd19ad-ca72-45c8-ae6d-2e7a1841bdf6)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/f5f63335-91ab-415e-bed6-258f63ffae3d)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/eb318c0a-d12b-4020-a470-ea7fb6958c09)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/32f0b2a6-539e-42d3-a22f-8bbe7a3eff22)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/432af190-ea0f-4ffb-a91b-ea3488567b46)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/40affee8-84ca-4c94-8204-5e4675e91946)
+
 
 # Implemented Features
 **1. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
