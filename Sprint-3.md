@@ -5,6 +5,13 @@ What are the key features or functionalities that users are requesting the most,
 
 # Eventual Connectivity Scenarios
 
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/53161f48-8fb5-4347-a78e-b1bc526c3f88)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/394025b6-8848-4c55-9d91-f7079d07192a)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/5332af2b-e9ea-4eae-8742-669ae9b2e2ec)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/9f0bf968-4528-4bf8-b521-afc643f43172)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/53be83c3-f000-4e11-b37e-d72555a30d09)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/7b7d7e08-d2b8-48a8-8fe8-5d91a062b020)
+
 # Implemented Features
 **1. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
 
