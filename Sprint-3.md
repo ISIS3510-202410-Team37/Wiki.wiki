@@ -1,5 +1,6 @@
 # Implemented BQs
-
+### Type 2: Direct user experience
+What are the most liked restaurants by users that a user can find nearby?
 ### Type 3: New or deprecated/updated features
 What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? 
 
