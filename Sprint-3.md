@@ -46,7 +46,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ERgt-
 
 ## Flutter
 
-https://github.com/ISIS3510-202401-Team31/Flutter/releases/tag/v1.0.0
+https://github.com/ISIS3510-202410-Team37/Flutter/releases/tag/v2.0.0
 
 **!!!!The endpoint for the smart feature API is running in an AWS server that is shut down for the moment due to financial reasons, if tested is needed please contact m.diaza2@uniandes.edu.co**
 
