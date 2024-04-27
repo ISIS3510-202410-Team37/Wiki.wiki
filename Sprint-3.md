@@ -38,6 +38,14 @@ What are the key features or functionalities that users are requesting the most,
 
 **6. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
 
+**7. Most liked restaurants:** Show the restaurant´s most liked that are near the user.
+
+**8. Save user preferences and update suggestions:** Show the restaurant´s according to what is updated on settings
+
+**9. Show plate detail:** Show the restaurant´s plate's detail with the ranking obtained
+
+**10. Distance from campus:** User can see the distance he is from campus on his profile
+
 # Ethics Video
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ERgt-zQkUZtNiBzKlzs99e0B90FCtR4oMV5AKTdROty0Pw?e=bx0qvT
