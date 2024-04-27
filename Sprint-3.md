@@ -18,6 +18,11 @@ What are the key features or functionalities that users are requesting the most,
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/32f0b2a6-539e-42d3-a22f-8bbe7a3eff22)
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/432af190-ea0f-4ffb-a91b-ea3488567b46)
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/40affee8-84ca-4c94-8204-5e4675e91946)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/95a939b8-8e38-4228-94cf-2fd53d2da106)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/609ae85a-08a9-4b28-8e34-9b7e7559aea9)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/38b5b5c3-e60c-4928-9d05-a43b4b9e4984)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/d01a4fbb-f2db-4acb-a79d-70085581139c)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/9585a81f-c84c-427e-a4b1-60ac2b13925c)
 
 
 # Implemented Features
