@@ -35,7 +35,7 @@ What are the key features or functionalities that users are requesting the most,
 
 # Ethics Video
 
-https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/EZbVLH39EhtMrKUgYP3j2v0B162Ecf-cpxJM5ILqeoL0ng
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ERgt-zQkUZtNiBzKlzs99e0B90FCtR4oMV5AKTdROty0Pw?e=bx0qvT
 
 # Application Release
 
