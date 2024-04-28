@@ -62,30 +62,30 @@ https://github.com/ISIS3510-202410-Team37/Flutter/releases/tag/v2.0.0
 
 ## Flutter Project
 
-https://github.com/orgs/ISIS3510-202401-Team37/projects/2
+https://github.com/orgs/ISIS3510-202410-Team37/projects/2
 
-https://github.com/ISIS3510-202401-Team37/Flutter/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202410-Team37/Flutter/pulls?q=is%3Apr+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team37/Flutter/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202410-Team37/Flutter/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team37/Flutter/milestones
+https://github.com/ISIS3510-202410-Team37/Flutter/milestones
 
 ## Backend Project
 
-https://github.com/orgs/ISIS3510-202401-Team37/projects/4
+https://github.com/orgs/ISIS3510-202410-Team37/projects/4
 
-https://github.com/ISIS3510-202401-Team37/Backend/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202410-Team37/Backend/pulls?q=is%3Apr+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team37/Backend/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202410-Team37/Backend/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team37/Backend/milestones
+https://github.com/ISIS3510-202410-Team37/Backend/milestones
 
 ## Analytics Project
 
-https://github.com/orgs/ISIS3510-202401-Team37/projects/5
+https://github.com/orgs/ISIS3510-202410-Team37/projects/5
 
-https://github.com/ISIS3510-202401-Team37/Analytics/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202410-Team37/Analytics/pulls?q=is%3Apr+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team37/Analytics/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202410-Team37/Analytics/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202401-Team37/Analytics/milestones
+https://github.com/ISIS3510-202410-Team37/Analytics/milestones
