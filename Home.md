@@ -3,7 +3,7 @@ This is the Wiki for our Mobile App Development Course
 ## **Team 37**
 
 * Mariana Díaz - m.diaza2@uniandes.edu.co - https://github.com/marianadiaz179
-* Daniel Garcia - da.garciap1@uniandes.edu.co - https://github.com/DanielGarcia45010
+* David Rincon - drinconc@uniandes.edu.co - https://github.com/DanielGarcia45010
 * Nicolás Maldonado - n.maldonado2@uniandes.edu.co - https://github.com/NicoMB22
 
 _**DISCLAIMER**_ : We used to be with Team 31 but we separated so until Sprint 2 the info is merged
