@@ -10,13 +10,15 @@
 # Implemented BQs - Sprint 3
 
 ## Type 2: Direct user experience
-What are the most liked restaurants by users that a user can find nearby? (David Rincón)
+- What are the most liked restaurants by users that a user can find nearby? (David Rincón)
 
 ## Type 3: New or deprecated/updated features
-What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Mariana Díaz)
+- What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Mariana Díaz)
 
 # Implemented BQs - Sprint 4
 
+## Type 2: Direct user experience
+-  What´s the average price of the places the users like the most that are nearby? (Mariana Díaz) 
 
 # Implemented Features
 
