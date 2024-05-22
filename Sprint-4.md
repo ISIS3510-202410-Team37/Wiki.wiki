@@ -67,11 +67,11 @@
 **1. Cache falling back to network:** Cached network image to cache all images uses by default this cache strategy (Add review - Mariana Díaz)
 **2. Cache but related to local storage:** Cache is stored of the comment the user is typing so he can return to it any time. (Add review - Mariana Díaz)
 
-## Local Storage
+# Local Storage
 
 **1. Shared Preferences:** When the user adds a new review, the review is saved in shared preferences since its personal information. (Add review - Mariana Díaz)
 
-## Concurrency Strategies
+# Concurrency Strategies
 
 **1. Async-Await:** The await is used to wait for the response of the API to store the review in the database. (Add review - Mariana Díaz)
 
