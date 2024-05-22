@@ -1,8 +1,21 @@
-# Implemented BQs
+# Implemented BQs - Sprint 2
 
-### Type 2: Direct user experience
-What are the most liked restaurants by users that a user can find nearby?
-### Type 3: New or deprecated/updated features
+## Type 1: App Telemetry
+- What are the main devices the app is being used in? Are they newer versions or older ones?  (Nicolás Maldonado)
+- What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels?  (Mariana Díaz)
+
+## Type 2: Direct user experience
+- How far (in kilometers) is the user from the campus area? (David Rincón)
+
+# Implemented BQs - Sprint 3
+
+## Type 2: Direct user experience
+What are the most liked restaurants by users that a user can find nearby? (David Rincón)
+
+## Type 3: New or deprecated/updated features
+What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Mariana Díaz)
+
+# Implemented BQs - Sprint 4
 
 
 # Implemented Features
@@ -33,7 +46,6 @@ What are the most liked restaurants by users that a user can find nearby?
 
 **11. See restaurant detail:** See all the details of the restaurants with more information than the one shown in the restaurants dashboard.
 
-
 ## Sprint 4
 
 **12. Create a new review:** User can add a new review for the restaurant they choose.
@@ -44,16 +56,32 @@ What are the most liked restaurants by users that a user can find nearby?
 
 **15. See plates and reviews:** See plates and reviews in the restaurant detail
 
+# Eventual Connectivity Strategies
+
+**1. Block functionality when offline:** Applied to "Add review" view (Mariana Díaz)
+
+# Caching Strategies
+
+**1. Cache falling back to network:** Cached network image to cache all images uses by default this cache strategy (Add review - Mariana Díaz)
+**2. Cache but related to local storage:** Cache is stored of the comment the user is typing so he can return to it any time. (Add review - Mariana Díaz)
+
+## Local Storage
+
+**1. Shared Preferences:** When the user adds a new review, the review is saved in shared preferences since its personal information. (Add review - Mariana Díaz)
+
+## Concurrency Strategies
+
+**1. Async-Await:** The await is used to wait for the response of the API to store the review in the database. (Add review - Mariana Díaz)
 
 # Ethics Video
 
-https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ERgt-zQkUZtNiBzKlzs99e0B90FCtR4oMV5AKTdROty0Pw?e=bx0qvT
+**Add video**
 
 # Application Release
 
 ## Flutter
 
-https://github.com/ISIS3510-202410-Team37/Flutter/releases/tag/v2.0.0
+**Add release**
 
 **!!!!The endpoint for the smart feature API is running in an AWS server that is shut down for the moment due to financial reasons, if tested is needed please contact m.diaza2@uniandes.edu.co**
 
