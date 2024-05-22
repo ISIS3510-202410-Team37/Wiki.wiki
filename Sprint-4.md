@@ -18,7 +18,7 @@
 # Implemented BQs - Sprint 4
 
 ## Type *: Combinations from 1 or 2 types
-- What areas of the application do you observe a higher abandonment rate or lower feature utilization ? Mariana Díaz
+- What areas of the application do you observe a higher abandonment rate or lower feature utilization? (Mariana Díaz)
 
 # Implemented Features
 
