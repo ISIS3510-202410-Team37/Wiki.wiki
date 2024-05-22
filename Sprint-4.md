@@ -17,8 +17,8 @@
 
 # Implemented BQs - Sprint 4
 
-## Type 2: Direct user experience
--  What´s the average price of the places the users like the most that are nearby? (Mariana Díaz) 
+## Type *: Combinations from 1 or 2 types
+- What areas of the application do you observe a higher abandonment rate or lower feature utilization ? Mariana Díaz
 
 # Implemented Features
 
