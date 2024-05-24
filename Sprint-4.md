@@ -75,6 +75,8 @@
 
 **1. Async-Await:** The await is used to wait for the response of the API to store the review in the database. (Add review - Mariana Díaz)
 
+# Micro Optimization Strategies
+
 # Ethics Video
 
 **Add video**
