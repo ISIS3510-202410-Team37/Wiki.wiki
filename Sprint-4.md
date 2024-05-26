@@ -95,6 +95,8 @@ The micro-optimization involved consolidating multiple setState calls into a sin
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/e60e318f-6e8d-4bf5-af87-f283016f9c76)
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/1dd96e9a-bd6c-4604-be26-674f80329eda)
 
+By consolidating multiple setState calls into a single call, the performance graph improves by showing reduced frame build times and lower CPU usage due to fewer widget rebuilds. This results in a more stable frame rate with fewer performance spikes, leading to a smoother and more responsive user experience. Consequently, the application becomes more efficient, with a noticeable reduction in rendering load and improved overall performance.
+
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/916f394e-dff4-4832-b573-f5a15721d2b4)
 
 
