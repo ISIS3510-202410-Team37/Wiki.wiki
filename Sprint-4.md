@@ -24,6 +24,63 @@ We can see there are some tasks that take a lot of CPU and a lot of time, approx
 
 Here we can see the overall usage of the app takes about 75 MB which was between the ranges we defined, however, it could still be optimized
 
+## Micro-optimization 1: Insertion into the database in batches
+
+These changes ensure that the insertion into the database is done in batches, reducing the overhead of multiple database transactions and improving performance.
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/78ffbd5f-1faa-4d27-9533-47a0c7aeedf0)
+
+When observing the new performance graph when the app launches we can see still some spikes but they are significantly reduced. This is also shown in the CPU profiler
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/5cd3f6ce-739b-40a2-a56d-104fa5f0fee8)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/ee142dc2-1cb9-4c00-83dc-12ecae33bbf0)
+
+## Micro-optimization 2: Painting of the favorites view
+
+Optimizing state management and reducing rebuilds target more efficient resource use and faster UI updates. Lazy loading with ListView.builder ensures that only visible items are rendered, saving memory. Improved error handling and connectivity checks provide a more robust and user-friendly interface, ensuring the app remains responsive and informative even in adverse conditions.
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/1a1c87b9-06c5-43ab-9316-54a42fe049e3)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/511a302f-cb9c-4a94-beef-37b022b8111c)
+
+
+The performance graph is visible to show that the performance spikes are lower when accesing this view
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/3a4dc563-0c9d-4dea-a286-1afbd7ab63e0)
+
+The memory graph now shows there is a less memory usage as expected
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/2ef7804c-a5a0-4cce-80f6-3f257982e726)
+
+## Micro-optimization 3: Search function and painting view
+
+Debouncing the search input to prevent excessive state updates and rebuilds was added, caching the connectivity check to avoid unnecessary updates, extracting the FutureBuilder logic for better readability, and using ListView.builder for efficient rendering of the horizontal restaurant list. These changes target performance improvements, reducing CPU and memory usage, and enhancing the overall user experience by ensuring smoother interactions and faster responses.
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/3e4508e1-6f95-4b86-878a-9b67082f2ba3)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/2a205a8e-4faf-4127-b00d-fddf4ed37d02)
+
+
+We can observe how the performance has been reduced when using this view
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/93052ce4-efcb-4eef-ad7e-3f030970b5d0)
+
+And there's also a significant change in the CPU graphs
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/b45b65f1-7730-4f33-8bd9-1f133f723f06)
+ 
+
+## Micro-optimization 4: Restaurant repository cache and network enhancement
+
+The _checkConnectivity method was streamlined to directly return a boolean value, simplifying the connectivity check process. Caching responses from network requests in the _cache map also helps in reducing redundant network calls and improves response times by serving cached data where applicable. These changes collectively contribute to a more efficient utilization of CPU resources, lower memory footprint, and faster response times by leveraging batch operations, optimized network request handling, and efficient data caching strategies.
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/83091d2f-cbc5-4bb5-ad79-f761ac528403)
+
+In the performance view is where the most change was observed since this is affecting directly the landing page, we can still see some spikes that are normal but there's definitely an improvement
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/cc4a9b0e-ae29-4896-942f-563ff92ab048)
+
+And the CPU profiler was optimized as well
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/7414a1b0-d4b3-4df0-a0cc-7e18bbef3935)
+
+
 # Implemented BQs - Sprint 2
 
 ## Type 1: App Telemetry
