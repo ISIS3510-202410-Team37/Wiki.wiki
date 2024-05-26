@@ -88,7 +88,7 @@ And the CPU profiler was optimized as well
 
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/7414a1b0-d4b3-4df0-a0cc-7e18bbef3935)
 
-## Micro-optimization 5: Deleting unnecesary calls to set_state in login button
+## Micro-optimization 5: Deleting unnecessary calls to set_state in login button
 
 The micro-optimization involved consolidating multiple setState calls into a single call. Previously, setState was called several times to update different variables, causing unnecessary multiple widget rebuilds and increasing rendering load. By grouping state updates into a single setState call, the number of rebuilds is reduced, enhancing efficiency and performance by decreasing the load on Flutter's rendering engine.
 
