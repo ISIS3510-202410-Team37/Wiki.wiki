@@ -194,6 +194,8 @@ Overall, the graph reflects these improvements by showing a more consistent and 
 
 **17. View and delete user's reservations:**: User can see his current reservations and delete them if he wants.
 
+**18. Plates suggestions:**: User can see which plates are suggested by the app considering his budget and the restaurants nearby.
+
 # Eventual Connectivity Strategies
 
 **1. Block functionality when offline:** Applied to "Add review" view (Mariana Díaz)
