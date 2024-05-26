@@ -190,11 +190,17 @@ Overall, the graph reflects these improvements by showing a more consistent and 
 
 **15. See plates and reviews:** See plates and reviews in the restaurant detail
 
+**16. Create a new reservation:**: User can create a reservation for a specific restaurant on the date and hour he wants.
+
+**17. View and modify user's reservations:**: User can see his current reservations and delete them if he wants.
+
 # Eventual Connectivity Strategies
 
 **1. Block functionality when offline:** Applied to "Add review" view (Mariana Díaz)
 
 **2. Show message when offline:** Applies to "My reviews" view (David Rincón)
+
+**3. Block functionality when offline:** Applied to "Reservations" view (Nicolas Maldonado).
 
 # Caching Strategies
 
@@ -208,12 +214,14 @@ Overall, the graph reflects these improvements by showing a more consistent and 
 
 **1. Shared Preferences:** When the user adds a new review, the review is saved in shared preferences since its personal information. (Add review - Mariana Díaz)
 
+**2. Shared Preferences:** When the user loads his current reservations, these are saved in shared preferences so it doesn't have to be loaded again from the database. (Reservation - Nicolas Maldonado)
 # Concurrency Strategies
 
 **1. Async-Await:** The await is used to wait for the response of the API to store the review in the database. (Add review - Mariana Díaz)
 
 **2. Stream:** The stream was used to wait for the reviews from the database. (My reviews - David Rincón)
 
+**3. FutureBuilder:** The FutureBuilder was used for the _buildMakeReservationSection widget so the main thread isn't blocked while it loads (Reservation - Nicolas Maldonado)
 # Ethics Video
 
 **Add video**
