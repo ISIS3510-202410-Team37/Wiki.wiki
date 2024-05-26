@@ -88,6 +88,17 @@ And the CPU profiler was optimized as well
 
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/7414a1b0-d4b3-4df0-a0cc-7e18bbef3935)
 
+## Micro-optimization 5: Deleting unnecesary calls to set_state in login button
+
+The micro-optimization involved consolidating multiple setState calls into a single call. Previously, setState was called several times to update different variables, causing unnecessary multiple widget rebuilds and increasing rendering load. By grouping state updates into a single setState call, the number of rebuilds is reduced, enhancing efficiency and performance by decreasing the load on Flutter's rendering engine.
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/e60e318f-6e8d-4bf5-af87-f283016f9c76)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/1dd96e9a-bd6c-4604-be26-674f80329eda)
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/916f394e-dff4-4832-b573-f5a15721d2b4)
+
+
+
 
 # Implemented BQs - Sprint 2
 
