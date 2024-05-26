@@ -159,6 +159,7 @@ And the CPU profiler was optimized as well
 # Caching Strategies
 
 **1. Cache falling back to network:** Cached network image to cache all images uses by default this cache strategy (Add review - Mariana Díaz)
+
 **2. Cache but related to local storage:** Cache is stored of the comment the user is typing so he can return to it any time. (Add review - Mariana Díaz)
 
 # Local Storage
