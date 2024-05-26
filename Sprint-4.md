@@ -100,6 +100,31 @@ By consolidating multiple setState calls into a single call, the performance gra
 ![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78225654/916f394e-dff4-4832-b573-f5a15721d2b4)
 
 
+## Micro-optimization 6: Reducing Object Creation Overhead in Repository Pattern for Improved Performance
+
+The optimization involves creating instances of UserRepository and AnalyticsRepository once as final fields in the PreferencesRepository constructor, rather than instantiating them repeatedly within each method. This approach improves performance by:
+
+**Reducing Object Creation Overhead:**
+
+- Instantiating objects is computationally expensive. By creating UserRepository and AnalyticsRepository once, we avoid the cost of repeatedly constructing these objects.
+
+**Enhancing Memory Usage:**
+
+- Keeping a single instance of each repository reduces the memory footprint, as multiple instances of the same object do not need to be stored.
+
+**Ensuring Consistency:**
+
+- Reusing the same instance ensures that any state maintained within these repositories remains consistent across method calls, which can be particularly important for classes managing user sessions or logging.
+
+This strategy is appropriate because it leverages the principles of object reuse and efficient memory management, which are critical in a performance-sensitive application such as a mobile app interacting with cloud services.
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/53f4f0e3-3692-4b60-865e-c961869c64a3)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/6b0ec8ec-cfd0-4cde-8410-916112e88468)
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/a242d2d2-8695-43b7-8fc9-3aa9284bba70)
+
+Overall, the graph reflects these improvements by showing a more consistent and lower frame time, fewer jank frames, and an improved average FPS, indicating a smoother and more responsive application.
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/66277226/9789ed01-85a9-4878-8b4b-9254fac0990b)
 
 
 # Implemented BQs - Sprint 2
