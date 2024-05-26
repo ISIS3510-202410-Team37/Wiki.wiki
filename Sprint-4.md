@@ -155,12 +155,15 @@ And the CPU profiler was optimized as well
 # Eventual Connectivity Strategies
 
 **1. Block functionality when offline:** Applied to "Add review" view (Mariana Díaz)
+**2. Show message when offline:** Applies to "My reviews" view (David Rincón)
 
 # Caching Strategies
 
 **1. Cache falling back to network:** Cached network image to cache all images uses by default this cache strategy (Add review - Mariana Díaz)
 
 **2. Cache but related to local storage:** Cache is stored of the comment the user is typing so he can return to it any time. (Add review - Mariana Díaz)
+
+**3. Network falling back to cache:** Map structure to keep the recent plates shown before. (Favorites - David Rincón)
 
 # Local Storage
 
@@ -169,6 +172,8 @@ And the CPU profiler was optimized as well
 # Concurrency Strategies
 
 **1. Async-Await:** The await is used to wait for the response of the API to store the review in the database. (Add review - Mariana Díaz)
+
+**2. Stream:** The stream was used to wait for the reviews from the database. (My reviews - David Rincón)
 
 # Micro Optimization Strategies
 
