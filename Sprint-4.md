@@ -248,7 +248,7 @@ https://github.com/ISIS3510-202410-Team37/Flutter/pulls?q=is%3Apr+is%3Aclosed
 
 https://github.com/ISIS3510-202410-Team37/Flutter/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202410-Team37/Flutter/milestones
+https://github.com/ISIS3510-202410-Team37/Flutter/milestones?state=closed
 
 ## Backend Project
 
@@ -258,7 +258,7 @@ https://github.com/ISIS3510-202410-Team37/Backend/pulls?q=is%3Apr+is%3Aclosed
 
 https://github.com/ISIS3510-202410-Team37/Backend/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202410-Team37/Backend/milestones
+https://github.com/ISIS3510-202410-Team37/Backend/milestones?state=closed
 
 ## Analytics Project
 
@@ -268,4 +268,4 @@ https://github.com/ISIS3510-202410-Team37/Analytics/pulls?q=is%3Apr+is%3Aclosed
 
 https://github.com/ISIS3510-202410-Team37/Analytics/issues?q=is%3Aissue+is%3Aclosed
 
-https://github.com/ISIS3510-202410-Team37/Analytics/milestones
+https://github.com/ISIS3510-202410-Team37/Analytics/milestones?state=closed
