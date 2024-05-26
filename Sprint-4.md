@@ -1,3 +1,29 @@
+# Micro optimization
+
+## Initial state of the app
+
+### Performance 
+
+When the app launches:
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/958d72af-bb0b-4221-9048-3f98ad18256e)
+
+As the app continues to execute 
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/6e8c4278-ce95-4204-b364-d438999f9129)
+
+This allows us to understand that the launch of the app is much slower, then the spikes are rare in the performance of the app, so its an overall good performance.
+
+### CPU Profiler
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/1fa3e931-6b29-4f60-8494-03f6e3929b23)
+
+We can see there are some tasks that take a lot of CPU and a lot of time, approximately 150 seconds the one that took the longest.
+
+### Memory
+
+![image](https://github.com/ISIS3510-202410-Team37/Wiki/assets/78369609/69d2a3ce-47a8-44a5-b08a-3ef8f7e68116)
+
+Here we can see the overall usage of the app takes about 75 MB which was between the ranges we defined, however, it could still be optimized
+
 # Implemented BQs - Sprint 2
 
 ## Type 1: App Telemetry
@@ -16,6 +42,9 @@
 - What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Mariana Díaz)
 
 # Implemented BQs - Sprint 4
+
+## Type 2: Direct user experience
+- Which dishes fall into the user's desired price range that they can find nearby? (David Rincón)
 
 ## Type *: Combinations from 1 or 2 types
 - What areas of the application do you observe a higher abandonment rate or lower feature utilization? (Mariana Díaz)
