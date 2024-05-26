@@ -1,3 +1,11 @@
+# Value proposition
+
+UniFood revolutionizes campus dining with its all-in-one app, offering a seamless and diverse culinary adventure tailored to individual preferences. Using advanced technology, UniFood provides personalized food recommendations based on dietary needs, past choices, and user preferences, ensuring every student finds their perfect meal without leaving campus. Beyond convenience, UniFood fosters community through shared experiences like group ordering, shared reviews, and food discovery challenges, all integrated with social platforms to encourage student engagement and interaction.
+
+The app saves students time with its user-friendly interface, quick ordering, and efficient delivery options, whether ordering individually or as a group. UniFood also features an enticing loyalty program that rewards users with exclusive perks and discounts, encouraging continued engagement and enhancing user satisfaction. Seamlessly integrated into the campus ecosystem, UniFood transforms every meal into a communal and rewarding experience, where students can share, discover, and savor the best of local culinary delights together.
+
+UniFood's revenue model includes commissions from partner restaurants, advertising fees, and premium features, ensuring sustainable growth while delivering a superior dining experience. With insights derived from user preferences, ordering behaviors, and engagement patterns, UniFood continuously enhances its offerings to provide a personalized, convenient, and community-driven dining solution for students.
+
 # Micro optimization
 
 ## Initial state of the app
