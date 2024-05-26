@@ -193,6 +193,7 @@ Overall, the graph reflects these improvements by showing a more consistent and 
 # Eventual Connectivity Strategies
 
 **1. Block functionality when offline:** Applied to "Add review" view (Mariana Díaz)
+
 **2. Show message when offline:** Applies to "My reviews" view (David Rincón)
 
 # Caching Strategies
@@ -212,8 +213,6 @@ Overall, the graph reflects these improvements by showing a more consistent and 
 **1. Async-Await:** The await is used to wait for the response of the API to store the review in the database. (Add review - Mariana Díaz)
 
 **2. Stream:** The stream was used to wait for the reviews from the database. (My reviews - David Rincón)
-
-# Micro Optimization Strategies
 
 # Ethics Video
 
