@@ -234,7 +234,7 @@ Overall, the graph reflects these improvements by showing a more consistent and 
 
 ## Flutter
 
-**Add release**
+https://github.com/ISIS3510-202410-Team37/Flutter/releases/tag/v3.0.0
 
 **!!!!The endpoint for the smart feature API is running in an AWS server that is shut down for the moment due to financial reasons, if tested is needed please contact m.diaza2@uniandes.edu.co**
 
