@@ -228,7 +228,7 @@ Overall, the graph reflects these improvements by showing a more consistent and 
 
 # Ethics Video
 
-**Add video**
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/EbP7Rf2p0WxMmUrJxnudj0gBJsjrw4scjISzTsQNRPMk1w
 
 # Application Release
 
